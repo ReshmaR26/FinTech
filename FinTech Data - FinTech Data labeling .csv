@@ -1,0 +1,51 @@
+Raw_Text,Intent,Sentiment,PII_Flag
+"""I'm at the grocery store and my card was just declined! I have enough money.""",Card_Decline,Frustrated,Low
+"""Hi, I'm Sarah Jenkins. I moved to 442 Oak St, Boston and need to update my files.""",Account_Update,Neutral,High
+"""URGENT: Someone just spent $400 at an Apple Store in London on my card!""",Fraud_Dispute,Panic/Urgent,Medium
+"""The ATM on 5th Ave just took my card and won't give it back. Help!""",ATM_Issue,Panic/Urgent,Medium
+"""Can I increase my credit limit? I’m planning to buy a new laptop next month.""",Limit_Increase,Neutral,Low
+"""Stop all my monthly payments to 'Mega-Gym LLC' immediately.""",Stop_Payment,Firm/Angry,Medium
+"""I lost my wallet at the airport. Please freeze my account right now!""",Fraud_Dispute,Panic/Urgent,Low
+"""My name is David Wu and I need to change my phone number to 555-0199.""",Account_Update,Neutral,High
+"""Why was my $12.50 Starbucks transaction declined this morning?""",Card_Decline,Frustrated,Medium
+"""I want to dispute a charge from 'Cloud-SaaS-Pro' for $59.99 I didn't buy.""",Fraud_Dispute,Angry,Medium
+"""The screen on the Airport Terminal ATM is frozen and my card is inside!""",ATM_Issue,Panic/Urgent,Medium
+"""Is it possible to get a higher limit? My salary just increased.""",Limit_Increase,Neutral,Low
+"""Cancel my recurring subscription to the Daily News Gazette.""",Stop_Payment,Neutral,Medium
+"""My card didn't work at the gas station. Is there a block on my account?""",Card_Decline,Frustrated,Low
+"""I am Robert Miller living at 12 Blue Lane. I need to update my email.""",Account_Update,Neutral,High
+"""Help! My card was stolen from my gym locker 10 minutes ago.""",Fraud_Dispute,Panic/Urgent,Low
+"""The machine didn't give me my $50 but the money left my account!""",ATM_Issue,Frustrated,Medium
+"""I'd like to apply for a $5,000 credit limit increase for travel.""",Limit_Increase,Neutral,Low
+"""I want to block all future charges from 'Fit-Life Subscription'.""",Stop_Payment,Firm,Medium
+"""I tried to pay for dinner and it was declined. This is embarrassing!""",Card_Decline,Angry,Low
+"""Update my mailing address to 77 Sunset Blvd, Los Angeles, CA.""",Account_Update,Neutral,High
+"""There is a weird $500 charge on my statement from an electronics shop.""",Fraud_Dispute,Frustrated,Medium
+"""I put my card in the ATM and it just made a clicking noise and kept it.""",ATM_Issue,Frustrated,Low
+"""My credit score improved, so I'm requesting a limit increase please.""",Limit_Increase,Neutral,Low
+"""Please stop the automatic billing for my Netflix account.""",Stop_Payment,Neutral,Medium
+"""Emergency: My card is declined and I'm stranded at the train station.""",Card_Decline,Panic/Urgent,Low
+"""This is Maria Garcia. My new address is 101 Pine Dr, Seattle.""",Account_Update,Neutral,High
+"""I see a $200 charge I didn't make. I think my card was cloned.""",Fraud_Dispute,Panic/Urgent,Medium
+"""The ATM at the mall is out of order and it still has my debit card.""",ATM_Issue,Panic/Urgent,Medium
+"""I'm calling to see if I qualify for a higher spending limit on my card.""",Limit_Increase,Neutral,Low
+"""My card was rejected at the pharmacy. I need my medicine today.""",Card_Decline,Panic/Urgent,Low
+"""I'm Thomas Reed. Please update my home address to 88 High St, Miami.""",Account_Update,Neutral,High
+"""Someone used my card at a gas station in a different state!""",Fraud_Dispute,Angry,Medium
+"""The ATM dispense slot didn't open, but my receipt says cash was given.""",ATM_Issue,Frustrated,Low
+"""I've been a loyal customer for 5 years, can I get a limit increase?""",Limit_Increase,Neutral,Low
+"""I never signed up for 'Monthly Apps Ltd'. Stop these payments.""",Stop_Payment,Angry,Medium
+"""My card is declined online but works in person. Why?""",Card_Decline,Neutral,Low
+"""Please change my primary contact to Linda Smith at 555-0102.""",Account_Update,Neutral,High
+"""There are five small charges from 'Test-Store' I didn't authorize.""",Fraud_Dispute,Frustrated,Medium
+"""The ATM screen went black while I was entering my PIN.""",ATM_Issue,Panic/Urgent,Low
+"""I need a higher limit to pay for my daughter's tuition fees.""",Limit_Increase,Neutral,Low
+"""End my recurring donation to the Global Charity Fund.""",Stop_Payment,Neutral,Medium
+"""Transaction failed at the post office. Is my card expired?""",Card_Decline,Neutral,Low
+"""I'm moving to London. My new address is 12 Thames Way, UK.""",Account_Update,Neutral,High
+"""My wallet was picked on the subway. Cancel all cards immediately!""",Fraud_Dispute,Panic/Urgent,Low
+"""I tried to withdraw $100, the machine reset, and no cash came out.""",ATM_Issue,Panic/Urgent,Low
+"""Requesting a $2,000 increase for home renovations.""",Limit_Increase,Neutral,Low
+"""Stop the automatic $29.99 charge for 'Premium Music'.""",Stop_Payment,Neutral,Medium
+"""Card declined at a restaurant. This is the third time this week!""",Card_Decline,Angry,Low
+"""My name is James Bond. Update my address to 007 Spy Lane, London.""",Account_Update,Neutral,High
